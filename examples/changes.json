@@ -1,0 +1,43 @@
+{
+  "files": [
+    "summary.md",
+    "brief.txt"
+  ],
+  "rules": [
+    {
+      "id": "quantity",
+      "files": [
+        "summary.md",
+        "brief.txt"
+      ],
+      "contains": "Current units",
+      "only_expected_numbers": true,
+      "op": "number",
+      "expected": "120",
+      "old": [
+        "100"
+      ],
+      "count": 1,
+      "tolerance": "0"
+    },
+    {
+      "id": "amount",
+      "files": [
+        "summary.md",
+        "brief.txt"
+      ],
+      "contains": "Current total",
+      "only_expected_numbers": true,
+      "op": "multiply",
+      "expected": [
+        "120",
+        "10"
+      ],
+      "old": [
+        "1000"
+      ],
+      "count": 1,
+      "tolerance": "0"
+    }
+  ]
+}
